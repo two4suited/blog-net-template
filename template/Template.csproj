@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <PackageType>Template</PackageType>
+    <PackageVersion>1.0.0</PackageVersion>
+    <PackageId>NetSolution.Template</PackageId>
+    <Title>NET Solution Template with Aspire 13.0</Title>
+    <Authors>Your Name</Authors>
+    <Description>A .NET 10 solution template with Aspire 13.0 single-file AppHost, minimal API, and optional Cosmos DB support</Description>
+    <PackageTags>dotnet-new;templates;aspire;aspire13;cosmos;net10</PackageTags>
+    <TargetFramework>net10.0</TargetFramework>
+
+    <IncludeContentInPack>true</IncludeContentInPack>
+    <IncludeBuildOutput>false</IncludeBuildOutput>
+    <ContentTargetFolders>content</ContentTargetFolders>
+    <NoWarn>$(NoWarn);NU5128</NoWarn>
+    <NoDefaultExcludes>true</NoDefaultExcludes>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="NetSolution\**\*" Exclude="NetSolution\**\bin\**;NetSolution\**\obj\**;NetSolution\**\.vs\**" />
+    <Compile Remove="**\*" />
+  </ItemGroup>
+
+</Project>

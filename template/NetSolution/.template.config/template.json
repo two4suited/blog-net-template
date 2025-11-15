@@ -1,0 +1,35 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "Your Name",
+  "classifications": ["Solution", "Web", "API", "Aspire"],
+  "identity": "NetSolution.Template",
+  "name": ".NET Solution with Aspire and Optional Cosmos DB",
+  "shortName": "netsolution",
+  "tags": {
+    "language": "C#",
+    "type": "solution"
+  },
+  "sourceName": "NetSolution",
+  "preferNameDirectory": true,
+  "symbols": {
+    "IncludeCosmos": {
+      "type": "parameter",
+      "datatype": "bool",
+      "defaultValue": "false",
+      "displayName": "Include Cosmos DB support",
+      "description": "Adds Cosmos DB support with a Data project containing Entity Framework configuration"
+    }
+  },
+  "sources": [
+    {
+      "modifiers": [
+        {
+          "condition": "(!IncludeCosmos)",
+          "exclude": [
+            "src/NetSolution.Data/**/*"
+          ]
+        }
+      ]
+    }
+  ]
+}

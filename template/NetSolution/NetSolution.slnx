@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/NetSolution.Api/NetSolution.Api.csproj" />
+    <Project Path="src/NetSolution.ServiceDefaults/NetSolution.ServiceDefaults.csproj" />
+    <!--#if (IncludeCosmos)-->
+    <Project Path="src/NetSolution.Data/NetSolution.Data.csproj" />
+    <!--#endif-->
+  </Folder>
+</Solution>

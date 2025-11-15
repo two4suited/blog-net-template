@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MyCosmosApp.Api/MyCosmosApp.Api.csproj" />
+    <Project Path="src/MyCosmosApp.ServiceDefaults/MyCosmosApp.ServiceDefaults.csproj" />
+    <Project Path="src/MyCosmosApp.Data/MyCosmosApp.Data.csproj" />
+  </Folder>
+</Solution>

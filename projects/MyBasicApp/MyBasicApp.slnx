@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MyBasicApp.Api/MyBasicApp.Api.csproj" />
+    <Project Path="src/MyBasicApp.ServiceDefaults/MyBasicApp.ServiceDefaults.csproj" />
+  </Folder>
+</Solution>
